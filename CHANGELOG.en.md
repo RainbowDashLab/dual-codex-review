@@ -4,6 +4,10 @@
 
 [Home](README.md)
 
+## v0.3
+
+Added root-cause comparisons, held-out cases, ablation, resource checks and retry limits across interruptions.
+
 ## v0.2 · Bilingual documentation
 
 Added English task cards, role instructions, acceptance reports, tutorials and tool documentation. The handoff remains manual. No new permissions.

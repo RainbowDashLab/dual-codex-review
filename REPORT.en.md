@@ -19,3 +19,8 @@ Card revision ____ · Baseline ____ · Candidate ____ · Review time ____
   Mark anything unconfirmed as pending.
 - Main stage ____ · Permissions consumed ____ · Running work ____
 - Return point after an interruption ____ · Next action ____
+
+First divergence and evidence ____. Unknowns ____. Ablation result or reason omitted ____.
+Options actually tested and resource differences ____. Replacement boundary ____. Held-out result ____.
+Capability gap ____. Impact ____. Blocks delivery? ____. Fallback ____. Retest trigger after upgrade ____.
+Round ID ____. Used to date ____. Remaining ____. Final report reference ____.

@@ -19,3 +19,7 @@ The owner maintains this card. Give both chats the same revision.
 | Hands-on acceptance scenario | ____ |
 
 Blank fields grant no additional permission. When requirements change, increment the revision and retain prior criteria and reasons for the change.
+
+Competing explanations ____ and ____. Decision-changing result ____.
+Held-out case ____. Equivalent phrasing ____. Similar wording with different intent ____.
+Round limit ____. Used ____. Remaining ____. Round ID ____. Reconcile the same ID after interruption.

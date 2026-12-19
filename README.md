@@ -15,7 +15,7 @@ One chat builds the fix. A second chat looks for counterexamples independently. 
 | 2. A 实现并自测，B 先独立写反例。<br>A builds and tests. B drafts independent cases before seeing A’s report. | [研发](BUILD.md) · [审查](REVIEW.md) | [Build](BUILD.en.md) · [Review](REVIEW.en.md) |
 | 3. 固定版本，交给 B 复核。<br>Freeze the candidate and hand it to B. | [验收表](REPORT.md) · [版本核对](docs/TOOLS.md) | [Report](REPORT.en.md) · [Version check](docs/TOOLS.en.md) |
 
-**v0.2** · 手动交接，无需服务，两个对话不会自动通信。<br>
+**v0.3** · 手动交接，无需服务，两个对话不会自动通信。<br>
 Manual handoff. No service to install. The chats do not communicate automatically.
 
 [更新记录](CHANGELOG.md) · [Changelog](CHANGELOG.en.md) · [单对话方案 · One-chat workflow](https://github.com/RainbowDashLab/evidence-led-engineering) · [作者主页 · Profile](https://github.com/RainbowDashLab)

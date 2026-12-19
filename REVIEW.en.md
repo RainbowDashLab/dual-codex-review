@@ -9,3 +9,6 @@ Review independently. Keep findings in this chat. Use read-only access. Do not e
 3. Read the builder’s report. Check that the version, conditions, results and failures support each claim. Explain reused evidence. Pursue only gaps that could change the verdict. Mark changed builds or missing evidence as pending. Prior approval does not carry over.
 
 Use [the report](REPORT.en.md). For blockers give the trigger, expected and observed behavior, location, impact and smallest retest. Separate suggestions. Resolve disagreements with the least costly discriminating experiment. Preserve criteria and wait for a new candidate after review.
+
+## Independent review
+Read only. Check the first divergence, original failures, held-out paraphrases, near opposites, boundary changes and ablation evidence. Verify actual upstream trials, comparable costs and replaceability. Judge routing, requests, generation, warnings and grading separately. A warning does not correct an answer. Mark missing evidence when testing is unauthorized. Stop when no new information is expected or the agreed limit is reached. Report remaining impact, fallback and retest conditions.
