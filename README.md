@@ -15,3 +15,5 @@
 **v0.1** 由你手动交接，无需安装服务，两个对话不会自动通信。[查看更新](CHANGELOG.md)
 
 [核对文件版本](docs/TOOLS.md) · [只用一个 AI？](https://github.com/3048213527-collab/evidence-led-engineering)
+
+[← 返回作者主页](https://github.com/3048213527-collab)
