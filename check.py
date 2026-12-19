@@ -1,4 +1,4 @@
-"""Print or check a candidate directory fingerprint. Python 3.10+."""
+"""生成或核对候选目录摘要。 · Print or check a candidate directory fingerprint. Python 3.10+."""
 import argparse
 import hashlib
 import json
@@ -11,7 +11,7 @@ def fingerprint(root):
     def inspect(path):
         info = path.lstat()
         if stat.S_ISLNK(info.st_mode) or getattr(info, "st_file_attributes", 0) & 1024:
-            raise ValueError(f"Linked path refused: {path}")
+            raise ValueError(f"拒绝链接路径 · Linked path refused: {path}")
         return info.st_mode
 
     def walk(folder):
@@ -26,21 +26,21 @@ def fingerprint(root):
                         digest.update(chunk)
                 yield (path.relative_to(root).as_posix(), digest.hexdigest())
             else:
-                raise ValueError(f"Unsupported file: {path}")
+                raise ValueError(f"不支持的文件 · Unsupported file: {path}")
 
     if not stat.S_ISDIR(inspect(root)):
-        raise ValueError("Expected a directory")
+        raise ValueError("需要目录 · Expected a directory")
     rows = list(walk(root))
     if not rows:
-        raise ValueError("Empty candidate")
+        raise ValueError("候选目录为空 · Empty candidate")
     data = json.dumps(rows, separators=(",", ":")).encode("ascii")
     return len(rows), hashlib.sha256(data).hexdigest()
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("directory", type=Path)
-    parser.add_argument("--expect", help="Expected SHA-256 from original handoff")
+    parser.add_argument("directory", type=Path, help="候选目录 · Candidate directory")
+    parser.add_argument("--expect", help="交接时的 SHA-256 · Expected SHA-256 from original handoff")
     args = parser.parse_args()
     try:
         count, actual = fingerprint(args.directory)

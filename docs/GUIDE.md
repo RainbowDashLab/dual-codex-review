@@ -1,12 +1,14 @@
+[English](GUIDE.en.md) · 简体中文
+
 [返回首页](../README.md)
 
 # 双 Codex 交叉验收 · Dual Codex Review
 
 **一个对话负责实现，另一个先独立找反例。你根据证据决定能不能交付。**
 
-**v0.1**　·　[下载完整工作流](https://github.com/3048213527-collab/dual-codex-review/archive/refs/heads/main.zip)　·　[任务卡](../TASK.md)　·　[研发指令](../BUILD.md)　·　[审查指令](../REVIEW.md)　·　[更新记录](../CHANGELOG.md)
+**v0.2**　·　[下载完整工作流](https://github.com/3048213527-collab/dual-codex-review/archive/refs/heads/main.zip)　·　[任务卡](../TASK.md)　·　[研发指令](../BUILD.md)　·　[审查指令](../REVIEW.md)　·　[更新记录](../CHANGELOG.md)
 
-> 这是一个手动交接的中文工作流。开两个 Codex 对话就能试，不需要部署服务。两个对话不会自动互发消息、后台监控或发布代码。
+> 这是一个手动交接的双语工作流。开两个 Codex 对话就能试，不需要部署服务。两个对话不会自动互发消息、后台监控或发布代码。
 
 ## 为什么值得多开一个对话？
 
