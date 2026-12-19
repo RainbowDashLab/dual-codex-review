@@ -3,7 +3,7 @@
 一个对话写代码，另一个独立找反例。你根据证据决定能否交付。<br>
 One chat builds the fix. A second chat looks for counterexamples independently. You decide whether to ship.
 
-**[下载工作流 · Download ZIP](https://github.com/3048213527-collab/dual-codex-review/archive/refs/heads/main.zip)** · [中文教程](docs/GUIDE.md) · [English guide](docs/GUIDE.en.md)
+**[下载工作流 · Download ZIP](https://github.com/RainbowDashLab/dual-codex-review/archive/refs/heads/main.zip)** · [中文教程](docs/GUIDE.md) · [English guide](docs/GUIDE.en.md)
 
 > 研发端测到了 23:59:59。审查端问，23:59:59.500 的订单呢？<br>
 > The builder tested 23:59:59. The reviewer asked, “What happens to an order at 23:59:59.500?”<br>
@@ -18,4 +18,4 @@ One chat builds the fix. A second chat looks for counterexamples independently. 
 **v0.2** · 手动交接，无需服务，两个对话不会自动通信。<br>
 Manual handoff. No service to install. The chats do not communicate automatically.
 
-[更新记录](CHANGELOG.md) · [Changelog](CHANGELOG.en.md) · [单对话方案 · One-chat workflow](https://github.com/3048213527-collab/evidence-led-engineering) · [作者主页 · Profile](https://github.com/3048213527-collab)
+[更新记录](CHANGELOG.md) · [Changelog](CHANGELOG.en.md) · [单对话方案 · One-chat workflow](https://github.com/RainbowDashLab/evidence-led-engineering) · [作者主页 · Profile](https://github.com/RainbowDashLab)

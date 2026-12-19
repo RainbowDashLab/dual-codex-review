@@ -6,7 +6,7 @@
 
 **一个对话负责实现，另一个先独立找反例。你根据证据决定能不能交付。**
 
-**v0.2**　·　[下载完整工作流](https://github.com/3048213527-collab/dual-codex-review/archive/refs/heads/main.zip)　·　[任务卡](../TASK.md)　·　[研发指令](../BUILD.md)　·　[审查指令](../REVIEW.md)　·　[更新记录](../CHANGELOG.md)
+**v0.2**　·　[下载完整工作流](https://github.com/RainbowDashLab/dual-codex-review/archive/refs/heads/main.zip)　·　[任务卡](../TASK.md)　·　[研发指令](../BUILD.md)　·　[审查指令](../REVIEW.md)　·　[更新记录](../CHANGELOG.md)
 
 > 这是一个手动交接的双语工作流。开两个 Codex 对话就能试，不需要部署服务。两个对话不会自动互发消息、后台监控或发布代码。
 
@@ -71,14 +71,14 @@
 |换账号或中断后怎么接着做？|[REPORT.md](../REPORT.md) 记录主线、授权、已用证据和下一步|
 |担心验收后文件变了？|[TOOLS.md](TOOLS.md) 用 [check.py](../check.py) 比较路径和文件内容，需 Python 3.10 以上|
 |想确认校验工具本身能工作？|运行 `python -B test_check.py`，查看 [测试源码](../test_check.py)|
-|只有一个 AI 对话？|先用 [人机协作与工程验收](https://github.com/3048213527-collab/evidence-led-engineering) 里的提示词或技能|
+|只有一个 AI 对话？|先用 [人机协作与工程验收](https://github.com/RainbowDashLab/evidence-led-engineering) 里的提示词或技能|
 
 ## 换电脑和权限
 
 下载上方 ZIP 并解压到项目外，或运行以下命令。
 
 ```sh
-git clone https://github.com/3048213527-collab/dual-codex-review.git
+git clone https://github.com/RainbowDashLab/dual-codex-review.git
 ```
 
 项目源码、真实任务卡和进度记录请单独迁移。Git 项目可用 [独立工作树](https://learn.chatgpt.com/docs/environments/git-worktrees) 分开目录，但仍需设置实际权限。未来若接入 [非交互模式](https://learn.chatgpt.com/docs/non-interactive-mode)，需另行明确数据、额度和操作范围。

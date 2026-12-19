@@ -23,4 +23,4 @@
 - 可选 Python 工具核对文件是否变化。它不判断功能是否合格。
 - 真人验收和发布决定由负责人保留。当前没有自动调度、自动通信或后台监控。
 
-[查看首版文件](https://github.com/3048213527-collab/dual-codex-review/tree/71588fc) · [纸面演示](docs/EXAMPLE.md)
+[查看首版文件](https://github.com/RainbowDashLab/dual-codex-review/tree/71588fc) · [纸面演示](docs/EXAMPLE.md)

@@ -16,4 +16,4 @@ Moved the [guide](docs/GUIDE.en.md), example and tool notes into docs. Added cop
 
 Both chats use one task card. The reviewer chooses counterexamples before reading the report. Freeze the candidate and preserve failures, permissions and return points. The optional Python checker detects file changes. The owner retains acceptance and release decisions. No automatic scheduling, communication or background monitoring.
 
-[First version](https://github.com/3048213527-collab/dual-codex-review/tree/71588fc) · [Example](docs/EXAMPLE.en.md)
+[First version](https://github.com/RainbowDashLab/dual-codex-review/tree/71588fc) · [Example](docs/EXAMPLE.en.md)

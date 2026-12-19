@@ -2,7 +2,7 @@
 
 # Dual Codex Review
 
-[Home](../README.md) · [Workflow ZIP](https://github.com/3048213527-collab/dual-codex-review/archive/refs/heads/main.zip) · [Changelog](../CHANGELOG.en.md)
+[Home](../README.md) · [Workflow ZIP](https://github.com/RainbowDashLab/dual-codex-review/archive/refs/heads/main.zip) · [Changelog](../CHANGELOG.en.md)
 
 Open two independent chats. You hand work between them. Neither monitors the other or publishes automatically. No service is required.
 
@@ -56,14 +56,14 @@ Testing requires separate permission and an independent copy. Both chats can sha
 
 Let B wait during normal development and long tests. Bring it back for recurring failures, conflicting evidence or a candidate ready to try. Stop and preserve evidence on device protection events or data risks.
 
-Use [the report](../REPORT.en.md) to resume after switching accounts. Check files with [the optional tool](TOOLS.en.md) on Python 3.10+. Run `python -B test_check.py` to check the tool itself. For one chat use [Evidence-Led Engineering](https://github.com/3048213527-collab/evidence-led-engineering).
+Use [the report](../REPORT.en.md) to resume after switching accounts. Check files with [the optional tool](TOOLS.en.md) on Python 3.10+. Run `python -B test_check.py` to check the tool itself. For one chat use [Evidence-Led Engineering](https://github.com/RainbowDashLab/evidence-led-engineering).
 
 ## Moving to a new computer
 
 Extract the ZIP outside your project or clone the repository.
 
 ```sh
-git clone https://github.com/3048213527-collab/dual-codex-review.git
+git clone https://github.com/RainbowDashLab/dual-codex-review.git
 ```
 
 Move your project, real task card and checkpoints separately. Git worktrees separate directories. Access restrictions still apply. This repository contains generic templates, fictional examples and optional tools. No open-source license has been selected.
