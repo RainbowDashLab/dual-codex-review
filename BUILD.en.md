@@ -17,3 +17,5 @@ Deliver a frozen candidate at the agreed location. Identify the baseline, candid
 - Before another round, state which outcome would change the decision. Stop identical retries without new evidence. Record gaps, impact, fallback, retest conditions and resume point. Never pass a missing mandatory check. Reuse valid evidence while preserving affected regression, recovery and authorization checks.
 
 Carry the user’s round limit across interruptions. Detection alone is not a fix.
+
+Follow the [stage handoff](docs/HANDOFF.en.md). Record the digest, gaps and resume point without restarting completed work.

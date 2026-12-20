@@ -4,7 +4,7 @@
 
 [Home](../README.md) · [Workflow ZIP](https://github.com/RainbowDashLab/dual-codex-review/archive/refs/heads/main.zip) · [Changelog](../CHANGELOG.en.md)
 
-Open two independent chats. You hand work between them. Neither monitors the other or publishes automatically. No service is required.
+Open two independent chats. Use manual handoff or authorize a [stage handoff](HANDOFF.en.md). Neither monitors the other or publishes automatically. No service is required.
 
 ## Why separate the chats?
 

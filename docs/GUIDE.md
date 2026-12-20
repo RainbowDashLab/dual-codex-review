@@ -6,9 +6,9 @@
 
 **一个对话负责实现，另一个先独立找反例。你根据证据决定能不能交付。**
 
-**v0.3**　·　[下载完整工作流](https://github.com/RainbowDashLab/dual-codex-review/archive/refs/heads/main.zip)　·　[任务卡](../TASK.md)　·　[研发指令](../BUILD.md)　·　[审查指令](../REVIEW.md)　·　[更新记录](../CHANGELOG.md)
+**v0.4**　·　[下载完整工作流](https://github.com/RainbowDashLab/dual-codex-review/archive/refs/heads/main.zip)　·　[任务卡](../TASK.md)　·　[研发指令](../BUILD.md)　·　[审查指令](../REVIEW.md)　·　[更新记录](../CHANGELOG.md)
 
-> 这是一个手动交接的双语工作流。开两个 Codex 对话就能试，不需要部署服务。两个对话不会自动互发消息、后台监控或发布代码。
+> 默认手动交接，也可按[多阶段交接](HANDOFF.md)授权转交。不需要部署服务，不自动监控或发布。
 
 ## 为什么值得多开一个对话？
 

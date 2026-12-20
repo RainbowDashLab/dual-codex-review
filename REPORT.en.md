@@ -24,3 +24,5 @@ First divergence and evidence ____. Unknowns ____. Ablation result or reason omi
 Options actually tested and resource differences ____. Replacement boundary ____. Held-out result ____.
 Capability gap ____. Impact ____. Blocks delivery? ____. Fallback ____. Retest trigger after upgrade ____.
 Round ID ____. Used to date ____. Remaining ____. Final report reference ____.
+
+Handoff record (if applicable) · Sent ____ · Acknowledged ____ · Work evidence ____ · Acceptance ____

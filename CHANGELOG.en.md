@@ -4,6 +4,10 @@
 
 [Home](README.md)
 
+## v0.4
+
+Added stage-specific context, full message previews, permission checks and duplicate handoff prevention.
+
 ## v0.3
 
 Added root-cause comparisons, held-out cases, ablation, resource checks and retry limits across interruptions.

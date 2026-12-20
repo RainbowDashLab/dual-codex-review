@@ -23,3 +23,6 @@ Blank fields grant no additional permission. When requirements change, increment
 Competing explanations ____ and ____. Decision-changing result ____.
 Held-out case ____. Equivalent phrasing ____. Similar wording with different intent ____.
 Round limit ____. Used ____. Remaining ____. Round ID ____. Reconcile the same ID after interruption.
+
+Handoff method ____ · Recipient ____ · Package and digest ____
+Standing rules ____ · Superseded terms ____ · Next stage requires ____
